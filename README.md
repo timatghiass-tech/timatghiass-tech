@@ -10,8 +10,8 @@ Architecting resilient software infrastructure, runtime defense systems, and hig
 | Division | Core Mandate | Status |
 | :--- | :--- | :--- |
 | **Vraxxa Defenses** | Runtime security, core engine architecture & autonomous defense infrastructure | [@vraxxadefenses](https://github.com/vraxxadefenses) |
-| **Aneki Systems** | Full-cycle enterprise software engineering & intelligent workflow automation | Active Division |
-| **Drake Grid** | Distributed systems architecture & resilient infrastructure orchestration | Active Division |
+| **Aneki Systems** | Core ecosystems & foundational enterprise software architecture | `ACTIVE // INTERNAL` |
+| **Drake Grid** | Strategic access, strategic intelligence & asymmetric market infrastructure | `ACTIVE // INTERNAL` |
 
 ---
 
